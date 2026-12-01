@@ -8,7 +8,7 @@
 
 #### ** Threat Scoring & Risk Overview**
 ![PhishMail Threat Score Dashboard](images/phishmail-dashboard.png)
-*(Replace `docs/images/phishmail-dashboard.png` with your first exported screenshot showing the overall risk score and alert summary.)*
+
 
 > 📄 **Full Case Study & Demonstration:** **[View the PhishMail Demonstration Portfolio (PDF)](./PhishMail-Demo-Portfolio.pdf)** — *Includes detection architecture, rule logic, and full sample phishing investigation walkthroughs.*
 
