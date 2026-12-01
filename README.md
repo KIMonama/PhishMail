@@ -45,7 +45,7 @@ For this investigation, a fictional Microsoft 365 account-security notification 
 
 The email uses account-security concerns, urgency and a verification request to encourage the recipient to interact with a suspicious link.
 
-![Figure 1: Simulated email information](images/Picture1.png)
+![Figure 1: Simulated email information](<img src="images/Picture1.png" alt="Figure 1: Simulated email information" width="750" />)
 *Figure 1: Simulated email information.*
 
 ![Figure 2: Suspicious email body](images/Picture2.png)
